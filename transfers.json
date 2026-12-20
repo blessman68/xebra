@@ -1,6 +1,6 @@
 {
   "about": "Every Xebra transfer found on chain: Stellar and Arc from Xebra's contract events; transfers into Stellar from the mints Xebra's relayer signed; Solana and Sui from Xebra's fee paid in the burn's own transaction; Aptos and other EVM chains from payments into Xebra's fee address (tagged with Xebra's ERC-8021 code on EVM); and early transfers from before those existed, checked against Circle's record. Each row links to its transaction. Written by apps/web/scripts/transfers-record.mjs.",
-  "updatedAt": "2026-12-20T14:44:50.439Z",
+  "updatedAt": "2026-12-20T18:52:09.773Z",
   "totals": {
     "transfers": 61,
     "usdcSent": 3670.730958,
@@ -46,76 +46,76 @@
     }
   },
   "cursors": {
-    "arc": "37369214",
-    "stellar": "66097278",
+    "arc": "37398899",
+    "stellar": "66100245",
     "stellar-relayed": "{\"GALILA7JAKZWYAMOFUKUXUZV5HTR3PQSE2C6YUEUDHALRGU5PQZKCLAG\":\"282684529696591873\",\"GAV4VTN62KQCHZZMWA4EPNPQB3XCB7CJKUO7RW3SMH6I42F3RYUVXI65\":\"280613062674313217\"}",
-    "sui:0xad3cc362509703798caa24023957f3c381a73dfc6e9e963349d9114d79988508": "AAABEigCOgYQh+XYzRpKBgjZxd2qAQEB2WJXFQAAAAAAAAAAAAAAAA==",
+    "sui:0xad3cc362509703798caa24023957f3c381a73dfc6e9e963349d9114d79988508": "AAABEigCOgYQvpnOzhpKBgj/peGqAQEB/1JYFQAAAAAAAAAAAAAAAA==",
     "aptos:0x58c5010020298b5bd03c8184c6b92a0020fead9907aeedbc5919830f80b9617f": "8552914701",
-    "evm:arbitrum": "535092071",
+    "evm:arbitrum": "535142658",
     "evm:monad": "127202770",
-    "evm:sei": "249858350",
-    "evm:codex": "34439852",
+    "evm:sei": "249889556",
+    "evm:codex": "34447272",
     "evm:avalanche": "101960720",
-    "evm:plume": "113588038",
+    "evm:plume": "113625623",
     "evm:worldchain": "38468798",
     "evm:optimism": "160294409",
-    "evm:polygon": "99381497",
-    "evm:linea": "32945738",
+    "evm:polygon": "99391390",
+    "evm:linea": "32947217",
     "evm:hyperevm": "52796034",
-    "evm:arc": "37369227",
-    "evm:unichain": "67029409",
-    "evm:ethereum": "26672260",
-    "evm:cronos": "113080536",
-    "evm:plasma": "40801265",
-    "evm:morph": "31705875",
-    "evm:edge": "897160",
-    "evm:sonic": "84375224",
-    "evm:ink": "64279358",
-    "evm:injective": "196852226",
+    "evm:arc": "37398908",
+    "evm:unichain": "67044250",
+    "evm:ethereum": "26673493",
+    "evm:cronos": "113114543",
+    "evm:plasma": "40816106",
+    "evm:morph": "31714341",
+    "evm:edge": "897287",
+    "evm:sonic": "84382813",
+    "evm:ink": "64294199",
+    "evm:injective": "196877027",
     "evm:xlayer": "77418560",
-    "evm:pharos": "26099471",
+    "evm:pharos": "26114974",
     "evm:xdc": "110118524",
     "evm:base": "67231207"
   },
   "lastRunErrors": [
     {
       "source": "evm:optimism",
-      "at": "2026-12-20T14:42:49.166Z",
+      "at": "2026-12-20T18:50:09.724Z",
       "message": "eth_getLogs: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
     },
     {
       "source": "evm:hyperevm",
-      "at": "2026-12-20T14:42:55.752Z",
+      "at": "2026-12-20T18:50:16.072Z",
       "message": "eth_getLogs: execution aborted (timeout = 5s)"
     },
     {
       "source": "evm:avalanche",
-      "at": "2026-12-20T14:44:48.888Z",
+      "at": "2026-12-20T18:52:09.307Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:base",
-      "at": "2026-12-20T14:44:48.889Z",
+      "at": "2026-12-20T18:52:09.308Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:worldchain",
-      "at": "2026-12-20T14:44:48.890Z",
+      "at": "2026-12-20T18:52:09.308Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:monad",
-      "at": "2026-12-20T14:44:48.890Z",
+      "at": "2026-12-20T18:52:09.308Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:xdc",
-      "at": "2026-12-20T14:44:48.890Z",
+      "at": "2026-12-20T18:52:09.310Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:xlayer",
-      "at": "2026-12-20T14:44:48.891Z",
+      "at": "2026-12-20T18:52:09.310Z",
       "message": "no answer within 120 s"
     }
   ],
