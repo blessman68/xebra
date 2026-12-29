@@ -1,17 +1,17 @@
 {
   "about": "Every Xebra transfer found on chain: Stellar and Arc from Xebra's contract events; transfers into Stellar from the mints Xebra's relayer signed; Solana and Sui from Xebra's fee paid in the burn's own transaction; Aptos and other EVM chains from payments into Xebra's fee address (tagged with Xebra's ERC-8021 code on EVM); and early transfers from before those existed, checked against Circle's record. Each row links to its transaction. Written by apps/web/scripts/transfers-record.mjs.",
-  "updatedAt": "2026-12-29T01:18:50.554Z",
+  "updatedAt": "2026-12-29T08:30:22.250Z",
   "totals": {
-    "transfers": 83,
+    "transfers": 84,
     "usdcSent": 4580.563458,
-    "xebraFees": 3.303947,
+    "xebraFees": 3.316096,
     "chains": 9,
     "routes": 10,
     "bySource": {
       "polygon": {
-        "transfers": 1,
+        "transfers": 2,
         "usdcSent": 0,
-        "xebraFees": 0.012997
+        "xebraFees": 0.025146
       },
       "stellar": {
         "transfers": 48,
@@ -56,80 +56,95 @@
     }
   },
   "cursors": {
-    "arc": "38827647",
-    "stellar": "66243103",
+    "arc": "38879434",
+    "stellar": "66248281",
     "stellar-relayed": "{\"GALILA7JAKZWYAMOFUKUXUZV5HTR3PQSE2C6YUEUDHALRGU5PQZKCLAG\":\"284151265323089921\",\"GAV4VTN62KQCHZZMWA4EPNPQB3XCB7CJKUO7RW3SMH6I42F3RYUVXI65\":\"284252729629786113\"}",
-    "sui:0xad3cc362509703798caa24023957f3c381a73dfc6e9e963349d9114d79988508": "AAABEigCOgYQ+fL/hBtKBgj8kJWsAQEBfEiFFQAAAAAAAAAAAAAAAA==",
+    "sui:0xad3cc362509703798caa24023957f3c381a73dfc6e9e963349d9114d79988508": "AAABEigCOgYQgdSfhxtKBgjF0JusAQEBReiGFQAAAAAAAAAAAAAAAA==",
     "aptos:0x58c5010020298b5bd03c8184c6b92a0020fead9907aeedbc5919830f80b9617f": "8552914701",
-    "evm:arbitrum": "537603261",
+    "evm:arbitrum": "537692150",
     "evm:monad": "127202770",
-    "evm:sei": "251415692",
-    "evm:codex": "34804472",
+    "evm:sei": "251471452",
+    "evm:codex": "34817418",
     "evm:avalanche": "101960720",
-    "evm:plume": "115431574",
+    "evm:plume": "115496992",
     "evm:worldchain": "38468798",
     "evm:optimism": "160294409",
-    "evm:polygon": "99867652",
-    "evm:linea": "33024655",
+    "evm:polygon": "99884913",
+    "evm:linea": "33027633",
     "evm:hyperevm": "52796034",
-    "evm:arc": "38827666",
-    "evm:unichain": "67758651",
-    "evm:ethereum": "26732639",
-    "evm:cronos": "114558515",
-    "evm:plasma": "41530489",
-    "evm:morph": "32121237",
-    "evm:edge": "903694",
-    "evm:sonic": "84750693",
-    "evm:ink": "65008600",
-    "evm:injective": "198059040",
+    "evm:arc": "38879448",
+    "evm:unichain": "67784542",
+    "evm:ethereum": "26734778",
+    "evm:cronos": "114609481",
+    "evm:plasma": "41556381",
+    "evm:morph": "32135685",
+    "evm:edge": "903919",
+    "evm:sonic": "84761840",
+    "evm:ink": "65034491",
+    "evm:injective": "198101992",
     "evm:xlayer": "77418560",
-    "evm:pharos": "26837487",
+    "evm:pharos": "26862564",
     "evm:xdc": "110118524",
     "evm:base": "67231207"
   },
   "lastRunErrors": [
     {
       "source": "evm:optimism",
-      "at": "2026-12-29T01:16:51.150Z",
+      "at": "2026-12-29T08:28:22.926Z",
       "message": "eth_getLogs: Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode"
     },
     {
       "source": "evm:hyperevm",
-      "at": "2026-12-29T01:17:01.098Z",
+      "at": "2026-12-29T08:28:37.139Z",
       "message": "eth_getLogs: execution aborted (timeout = 5s)"
     },
     {
-      "source": "evm:xdc",
-      "at": "2026-12-29T01:17:08.171Z",
-      "message": "eth_blockNumber: rate-limit exceeded"
-    },
-    {
       "source": "evm:avalanche",
-      "at": "2026-12-29T01:18:50.041Z",
+      "at": "2026-12-29T08:30:21.772Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:base",
-      "at": "2026-12-29T01:18:50.041Z",
+      "at": "2026-12-29T08:30:21.775Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:worldchain",
-      "at": "2026-12-29T01:18:50.041Z",
+      "at": "2026-12-29T08:30:21.776Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:monad",
-      "at": "2026-12-29T01:18:50.041Z",
+      "at": "2026-12-29T08:30:21.776Z",
+      "message": "no answer within 120 s"
+    },
+    {
+      "source": "evm:xdc",
+      "at": "2026-12-29T08:30:21.776Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:xlayer",
-      "at": "2026-12-29T01:18:50.044Z",
+      "at": "2026-12-29T08:30:21.776Z",
       "message": "no answer within 120 s"
     }
   ],
   "transfers": [
+    {
+      "id": "polygon:0x56a164427e764793f68aa902b47f67dfc280f535a0583a8631839df55603a7b5:111",
+      "source": "polygon",
+      "proof": "fee-payment",
+      "tagged": true,
+      "sourceTx": "0x56a164427e764793f68aa902b47f67dfc280f535a0583a8631839df55603a7b5",
+      "sourceTxUrl": "https://polygonscan.com/tx/0x56a164427e764793f68aa902b47f67dfc280f535a0583a8631839df55603a7b5",
+      "at": "2026-12-29T07:30:28.000Z",
+      "sender": "0x101bf4820f9172445140f91db94bc708d7ad85b4",
+      "domain": null,
+      "amount": null,
+      "xebraFee": 0.012149,
+      "circleFee": null,
+      "to": null
+    },
     {
       "id": "polygon:0xbe1fcafea5f623d0406303c3b1883310e30bc1d7f37c0183ada7be47f705fd61:430",
       "source": "polygon",
