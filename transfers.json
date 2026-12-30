@@ -1,6 +1,6 @@
 {
   "about": "Every Xebra transfer found on chain: Stellar and Arc from Xebra's contract events; transfers into Stellar from the mints Xebra's relayer signed; Solana and Sui from Xebra's fee paid in the burn's own transaction; Aptos and other EVM chains from payments into Xebra's fee address (tagged with Xebra's ERC-8021 code on EVM); and early transfers from before those existed, checked against Circle's record. Each row links to its transaction. Written by apps/web/scripts/transfers-record.mjs.",
-  "updatedAt": "2026-12-30T02:54:30.468Z",
+  "updatedAt": "2026-12-30T10:31:25.301Z",
   "totals": {
     "transfers": 86,
     "usdcSent": 4603.563458,
@@ -56,81 +56,81 @@
     }
   },
   "cursors": {
-    "arc": "39011933",
-    "stellar": "66261528",
+    "arc": "39066762",
+    "stellar": "66267011",
     "stellar-relayed": "{\"GALILA7JAKZWYAMOFUKUXUZV5HTR3PQSE2C6YUEUDHALRGU5PQZKCLAG\":\"284151265323089921\",\"GAV4VTN62KQCHZZMWA4EPNPQB3XCB7CJKUO7RW3SMH6I42F3RYUVXI65\":\"284252729629786113\"}",
-    "sui:0xad3cc362509703798caa24023957f3c381a73dfc6e9e963349d9114d79988508": "AAABEigCOgYQrJ26jRtKBgjmrKysAQEBZhaLFQAAAAAAAAAAAAAAAA==",
+    "sui:0xad3cc362509703798caa24023957f3c381a73dfc6e9e963349d9114d79988508": "AAABEigCOgYQh8aDkBtKBginnbOsAQEBp86MFQAAAAAAAAAAAAAAAA==",
     "aptos:0x58c5010020298b5bd03c8184c6b92a0020fead9907aeedbc5919830f80b9617f": "8552914701",
-    "evm:arbitrum": "537925459",
+    "evm:arbitrum": "538023309",
     "evm:monad": "127202770",
-    "evm:sei": "251612867",
-    "evm:codex": "34850542",
+    "evm:sei": "251671583",
+    "evm:codex": "34864249",
     "evm:avalanche": "101960720",
-    "evm:plume": "115664816",
+    "evm:plume": "115734380",
     "evm:worldchain": "38468798",
     "evm:optimism": "160294409",
-    "evm:polygon": "99929077",
+    "evm:polygon": "99947353",
     "evm:linea": "33033350",
     "evm:hyperevm": "52796034",
-    "evm:arc": "39011944",
-    "evm:unichain": "67850791",
-    "evm:ethereum": "26740258",
-    "evm:cronos": "114741053",
-    "evm:plasma": "41622629",
-    "evm:morph": "32174755",
-    "evm:edge": "904509",
-    "evm:sonic": "84796545",
-    "evm:ink": "65100739",
-    "evm:injective": "198212586",
+    "evm:arc": "39066773",
+    "evm:unichain": "67878205",
+    "evm:ethereum": "26742525",
+    "evm:cronos": "114795921",
+    "evm:plasma": "41650044",
+    "evm:morph": "32191539",
+    "evm:edge": "904757",
+    "evm:sonic": "84814506",
+    "evm:ink": "65128154",
+    "evm:injective": "198258230",
     "evm:xlayer": "77418560",
-    "evm:pharos": "26923843",
+    "evm:pharos": "26948985",
     "evm:xdc": "110118524",
     "evm:base": "67231207"
   },
   "lastRunErrors": [
     {
-      "source": "evm:optimism",
-      "at": "2026-12-30T02:52:31.048Z",
-      "message": "eth_getLogs: Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode"
-    },
-    {
       "source": "evm:linea",
-      "at": "2026-12-30T02:52:31.059Z",
+      "at": "2026-12-30T10:29:25.254Z",
       "message": "eth_getLogs: service temporarily unavailable"
     },
     {
+      "source": "evm:optimism",
+      "at": "2026-12-30T10:29:25.262Z",
+      "message": "eth_getLogs: Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode"
+    },
+    {
       "source": "evm:hyperevm",
-      "at": "2026-12-30T02:52:40.779Z",
+      "at": "2026-12-30T10:30:03.253Z",
       "message": "eth_getLogs: execution aborted (timeout = 5s)"
     },
     {
       "source": "evm:avalanche",
-      "at": "2026-12-30T02:54:29.972Z",
+      "at": "2026-12-30T10:31:24.812Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:base",
-      "at": "2026-12-30T02:54:29.972Z",
+      "at": "2026-12-30T10:31:24.813Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:worldchain",
-      "at": "2026-12-30T02:54:29.972Z",
+      "at": "2026-12-30T10:31:24.814Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:monad",
-      "at": "2026-12-30T02:54:29.972Z",
+      "at": "2026-12-30T10:31:24.814Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:xdc",
-      "at": "2026-12-30T02:54:29.973Z",
+      "at": "2026-12-30T10:31:24.814Z",
       "message": "no answer within 120 s"
     },
     {
       "source": "evm:xlayer",
-      "at": "2026-12-30T02:54:29.974Z",
+      "at": "2026-12-30T10:31:24.815Z",
       "message": "no answer within 120 s"
     }
   ],
